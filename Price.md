@@ -1,0 +1,1 @@
+即便早已退役多時，Michael Jordan可能還是NBA最會賺錢的男人。
